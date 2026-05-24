@@ -1,5 +1,5 @@
 <h1 align="center">Simón Echeverri Zapata</h1>
-<p align="center"><strong>Operations Data Analyst · Automatización · Cloud & IA</strong></p>
+<p align="center"><strong>Operations Data Analyst · Automatización & Análisis de Datos</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/sim%C3%B3n-echeverri-zapata-ab813721b/">LinkedIn</a> ·
   <a href="mailto:simon.echeverri2003@gmail.com">Email</a> ·
@@ -8,43 +8,47 @@
 
 ---
 
-Ingeniero Administrativo especializado en **automatización de procesos**, **análisis de datos** y **optimización operativa**. Construyo soluciones con Python, SQL, Power BI e integraciones cloud (AWS, GCP) para reducir trabajo manual y mejorar la confiabilidad de los datos.
-
-### Stack principal
-`Python` · `SQL` · `TypeScript` · `AWS` · `GCP` · `Power BI` · `N8N` · `Docker` · `Git`
+Ingeniero Administrativo con experiencia en **automatización de procesos**, **análisis de datos** y **optimización operativa**. Trabajo con Python, SQL, Excel y Power BI para reducir trabajo manual, validar información y apoyar decisiones basadas en datos. Experiencia integrando **cloud** (AWS, GCP) e **IA** en flujos operativos reales.
 
 ---
 
-## Proyectos destacados
+## Experiencia
 
-| Proyecto | Descripción | Demo | Stack |
-|----------|-------------|------|-------|
-| [**bedrock-llm**](https://github.com/Echeverri222/bedrock-llm) | Agente de IA que analiza datos médicos desde S3 usando AWS Bedrock (CoHere Command R+) | [API en producción](https://web-production-a2ec4d.up.railway.app) | Python · AWS S3 · Bedrock · FastAPI |
-| [**invoice-transcript**](https://github.com/Echeverri222/invoice-transcript) | Procesamiento de facturas médicas con IA, extracción a Excel y almacenamiento en S3 | [App en Vercel](https://invoice-transcript.vercel.app) | TypeScript · OpenAI · GCP Vision · AWS S3 |
-| [**finanzas-personales**](https://github.com/Echeverri222/finanzas-personales) | App web para gestión de finanzas personales con dashboard interactivo | [Demo live](https://finanzas-personales-pearl.vercel.app) | Next.js · Supabase · Recharts |
-| [**running-web**](https://github.com/Echeverri222/running-web) | MVP para generación de planes de running personalizados | [Demo live](https://running-web.vercel.app) | Next.js · PostgreSQL · Prisma |
+**Operations Data Analyst** · ForUsAll · *Mar 2025 – Actualidad*  
+Automatización y análisis de datos · Python, SQL · QA de plataformas de datos · Pipelines e integraciones (APIs, web scraping, SFTP)
 
-<details>
-<summary><strong>Más proyectos</strong></summary>
-
-| Proyecto | Descripción |
-|----------|-------------|
-| [**anki-clone**](https://github.com/Echeverri222/anki-clone) | Clon de flashcards con repetición espaciada · [Demo](https://anki-clone-kappa.vercel.app) |
-| [**cloud-learning**](https://github.com/Echeverri222/cloud-learning) | Laboratorio local de servicios AWS, Azure y GCP (fork educativo) |
-
-</details>
+**Junior Data Analyst** · Vector Foods SAS · *Ago 2024 – Mar 2025*  
+Dashboards y análisis para finanzas, logística y comercio · Excel, Power BI, Python · Automatización de reportes
 
 ---
 
-## En qué trabajo
+## Competencias
 
-- Automatización de pipelines de datos (APIs, web scraping, SFTP)
-- QA y validación de integraciones de datos
-- Desarrollo de soluciones con IA para procesos operativos
-- Dashboards y análisis para decisiones de negocio
+**Datos & Análisis** — Python · SQL · Excel · Power BI · QA y validación de datos  
+
+**Cloud** — AWS (S3, Bedrock, Lambda) · GCP (Cloud Vision, Cloud Storage, Cloud Run)  
+
+**Automatización & IA** — N8N · Integración de IA en procesos · Codex · Cursor  
+
+**Desarrollo** — Git · GitHub · Docker
+
+---
+
+## Formación
+
+**Ingeniería Administrativa** — Universidad EIA · *2020 – 2025* · Promedio 4.45/5.0  
+
+**Intercambio académico** — Frankfurt University of Applied Sciences · *2024* · Finanzas internacionales
+
+---
+
+## Idiomas
+
+Español (nativo) · Inglés (avanzado)
 
 ---
 
 <p align="center">
-  <i>Abierto a colaboraciones y oportunidades en data, automatización y cloud.</i>
+  <i>Repositorios con side projects y experimentos técnicos.</i><br>
+  <i>Abierto a oportunidades en data, automatización y cloud.</i>
 </p>
