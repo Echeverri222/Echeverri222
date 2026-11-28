@@ -50,5 +50,4 @@ Español (nativo) · Inglés (avanzado)
 
 <p align="center">
   <i>Repositorios con side projects y experimentos técnicos.</i><br>
-  <i>Abierto a oportunidades en data, automatización y cloud.</i>
 </p>
